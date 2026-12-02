@@ -1,4 +1,6 @@
-### Stitch utilities
+# [ARCHIVED] Stitch utilities
+
+> _This package has been archived and is no longer maintained._
 
 **coalesce_fields** ([source](macros/coalesce_fields.sql))
 
